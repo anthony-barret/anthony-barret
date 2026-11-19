@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## Languages
+
+![SkillIcons](https://skillicons.dev/icons?i=bash,go,latex,md,python)
+
+## Tools & Libraries
+
+![SkillIcons](https://skillicons.dev/icons?i=arch,discord,django,docker,fastapi,git,github,githubactions,gitlab,kubernetes,linux,postgres,redis)
