@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 ## Languages
 
-![SkillIcons](https://skillicons.dev/icons?i=bash,go,latex,md,python)
+![SkillIcons](https://skillicons.dev/icons?i=bash,c,go,latex,md,python)
 
 ## Tools & Libraries
 
