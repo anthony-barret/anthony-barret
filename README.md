@@ -21,4 +21,4 @@ Here are some ideas to get you started:
 
 ## Tools & Libraries
 
-![SkillIcons](https://skillicons.dev/icons?i=arch,discord,django,docker,fastapi,git,github,githubactions,gitlab,kubernetes,linux,postgres,redis)
+![SkillIcons](https://skillicons.dev/icons?i=arch,arduino,discord,django,docker,fastapi,git,github,githubactions,gitlab,kubernetes,linux,postgres,redis)
